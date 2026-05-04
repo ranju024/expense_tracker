@@ -1,0 +1,28 @@
+# Environments
+.venv
+venv/
+env/
+
+# Python caching
+__pycache__/
+*.py[cod]
+
+# IDEs
+.vscode/
+.idea/
+
+# Secret Variables
+.env
+
+# Database
+*.db
+*.sqlite3
+pgdata/
+
+# Logs
+*.log
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
